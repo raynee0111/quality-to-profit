@@ -1,0 +1,8 @@
+id,form,rate,machine_rate,crew,setup_hr,validated_rh,min_batch,max_batch,hours_per_week,backlog_hr
+ENC-1,softgel,42000,210,4,6,true,100000,900000,100,60
+ENC-2,softgel,28000,150,4,7,false,50000,500000,80,20
+CAP-1,hard_capsule,90000,160,2,3,true,100000,1500000,100,70
+CAP-2,hard_capsule,55000,110,2,2.5,false,30000,600000,80,10
+TAB-1,tablet,120000,190,3,4,true,200000,2000000,100,40
+TAB-2,tablet,70000,120,3,3.5,false,50000,800000,80,30
+PWD-1,powder,9000,130,3,2,true,5000,120000,80,15

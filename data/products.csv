@@ -1,0 +1,25 @@
+id,name,form,material,unit_weight_mg,packaging,tol_pct,needs_rh,customer_id,cold_start,spec_version,price_markup
+P001,Omega-3 Fish Oil 1000 mg,softgel,oil_based,1400,bottle_120,5,false,C01,false,v1,1.55
+P002,Vitamin D3 2000 IU,softgel,oil_based,350,bottle_60,7.5,false,C02,false,v1,1.38
+P003,Krill Oil 500 mg,softgel,oil_based,800,bottle_60,5,false,C03,false,v1,1.22
+P004,CoQ10 100 mg,softgel,vitamin_blend,650,bottle_60,5,true,C04,false,v1,1.62
+P005,Vitamin E 400 IU,softgel,oil_based,600,bottle_120,7.5,false,C05,false,v1,1.45
+P006,Prenatal Multi Softgel,softgel,vitamin_blend,1300,bottle_60,5,true,C06,false,v1,1.3
+P007,Turmeric Extract 500 mg,hard_capsule,herbal_extract,600,bottle_60,7.5,false,C01,false,v1,1.5
+P008,Probiotic 20B CFU,hard_capsule,hygroscopic_probiotic,400,blister_30,7.5,true,C02,false,v1,1.18
+P009,Ashwagandha 600 mg,hard_capsule,herbal_extract,700,bottle_60,7.5,false,C03,false,v1,1.55
+P010,Magnesium Glycinate,hard_capsule,mineral,850,bottle_120,5,false,C04,false,v1,1.38
+P011,Elderberry Zinc,hard_capsule,herbal_extract,500,bottle_60,7.5,false,C05,false,v1,1.22
+P012,Probiotic Women's 30B,hard_capsule,hygroscopic_probiotic,450,bottle_60,7.5,true,C06,false,v1,1.62
+P013,Calcium + D3 600 mg,tablet,mineral,1500,bottle_120,5,false,C01,false,v1,1.45
+P014,Daily Multivitamin,tablet,vitamin_blend,1200,bottle_120,5,false,C02,false,v1,1.3
+P015,Vitamin C 1000 mg,tablet,vitamin_blend,1300,bottle_60,5,false,C03,false,v1,1.5
+P016,Iron 65 mg,tablet,mineral,500,blister_30,5,false,C04,false,v1,1.18
+P017,B-Complex,tablet,vitamin_blend,900,bottle_60,7.5,false,C05,false,v1,1.55
+P018,Greens Superfood Powder,powder,herbal_extract,10000,pouch_30,10,true,C06,false,v1,1.38
+P019,Electrolyte Stick,powder,mineral,6000,pouch_30,10,true,C01,false,v1,1.22
+P020,Collagen Peptides,powder,vitamin_blend,11000,pouch_30,10,false,C02,false,v1,1.62
+P021,Protein Probiotic Blend,powder,hygroscopic_probiotic,30000,pouch_30,10,true,C03,false,v1,1.45
+P022,NEW: Algae Omega-3 Vegan Softgel,softgel,oil_based,1100,bottle_60,5,false,C04,true,v1,1.3
+P023,NEW: Sleep Gummy-Alternative Capsule,hard_capsule,herbal_extract,550,bottle_60,7.5,false,C05,true,v1,1.5
+P024,NEW: Probiotic Kids Chewable Tablet,tablet,hygroscopic_probiotic,1000,blister_30,5,true,C06,true,v1,1.18

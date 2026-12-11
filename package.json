@@ -1,0 +1,14 @@
+{
+  "name": "quality-to-profit",
+  "version": "0.1.1",
+  "description": "Cross-product manufacturing intelligence & profitability optimization — research prototype on synthetic data",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "validate": "node scripts/validate.mjs",
+    "export-data": "node scripts/export-data.mjs",
+    "start": "python -m http.server 8080"
+  },
+  "license": "MIT"
+}
